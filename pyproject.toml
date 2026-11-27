@@ -1,2 +1,0 @@
-[tool.vercel]
-entrypoint = "Ecommerce Sales Prediction.api.app:app"
