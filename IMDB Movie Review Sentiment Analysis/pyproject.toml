@@ -1,2 +1,11 @@
+[project]
+name = "imdb-movie-review-sentiment"
+version = "0.1.0"
+dependencies = [
+    "Flask",
+    "joblib",
+    "scikit-learn",
+]
+
 [tool.vercel]
 entrypoint = "api.app:app"
