@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <title>Laptop Price Predictor</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="/styles.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-dark border-bottom border-secondary-subtle">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="/">
+        <span class="brand-mark">L</span>
+        LAPTOP<span class="text-red">/</span>VALUE
+      </a>
+      <span class="nav-caption">ML PRICE ESTIMATOR</span>
+    </div>
+  </nav>
+
+  <main class="container page-wrap">
+    <section class="intro">
+      <p class="eyebrow"><span class="live-dot"></span> MODEL-POWERED ESTIMATE</p>
+      <h1>Find your laptop's<br><span class="text-red">estimated value.</span></h1>
+      <p class="intro-copy">Tell us about the specifications. Our regression model will estimate a price based on laptop listings in the training dataset.</p>
+    </section>
+
+    <div class="row g-4 align-items-start">
+      <div class="col-lg-8">
+        <form id="predict-form" class="form-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow mb-1">YOUR CONFIGURATION</p>
+              <h2>Laptop specifications</h2>
+            </div>
+            <span class="required-note">All fields required</span>
+          </div>
+
+          <div id="form-error" class="alert alert-danger d-none" role="alert"></div>
+          <div class="form-section">
+            <h3><span>01</span> Device</h3>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="brand" class="form-label">Brand</label>
+                <select id="brand" name="brand" class="form-select" data-default="HP" required></select>
+              </div>
+              <div class="col-md-6">
+                <label for="operating_system" class="form-label">Operating system</label>
+                <select id="operating_system" name="operating_system" class="form-select" data-default="Windows 11" required></select>
+              </div>
+              <div class="col-md-6">
+                <label for="display_inches" class="form-label">Display size <span class="unit">(inches)</span></label>
+                <select id="display_inches" name="display_inches" class="form-select" data-default="15.6" required></select>
+              </div>
+              <div class="col-md-6">
+                <label for="warranty_years" class="form-label">Warranty</label>
+                <select id="warranty_years" name="warranty_years" class="form-select" data-default="1" required></select>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h3><span>02</span> Performance</h3>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="processor_brand" class="form-label">Processor brand</label>
+                <select id="processor_brand" name="processor_brand" class="form-select" data-default="Intel" required></select>
+              </div>
+              <div class="col-md-6">
+                <label for="processor_family" class="form-label">Processor family</label>
+                <select id="processor_family" name="processor_family" class="form-select" data-default="Core i5" required></select>
+              </div>
+              <div class="col-md-6">
+                <label for="processor_generation" class="form-label">Processor generation</label>
+                <select id="processor_generation" name="processor_generation" class="form-select" data-default="12" required></select>
+              </div>
+              <div class="col-md-6">
+                <label for="gpu" class="form-label">Graphics (GPU)</label>
+                <select id="gpu" name="gpu" class="form-select" data-default="Integrated" required></select>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h3><span>03</span> Memory &amp; extras</h3>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="ram_gb" class="form-label">Memory (RAM)</label>
+                <select id="ram_gb" name="ram_gb" class="form-select" data-default="16" required></select>
+              </div>
+              <div class="col-md-6">
+                <label for="ram_type" class="form-label">Memory type</label>
+                <select id="ram_type" name="ram_type" class="form-select" data-default="DDR4" required></select>
+              </div>
+              <div class="col-md-6">
+                <label for="ssd_gb" class="form-label">SSD storage</label>
+                <select id="ssd_gb" name="ssd_gb" class="form-select" data-default="512" required></select>
+              </div>
+              <div class="col-md-6">
+                <label for="touchscreen" class="form-label">Touchscreen</label>
+                <select id="touchscreen" name="touchscreen" class="form-select" data-default="0" required>
+                  <option value="0">No</option>
+                  <option value="1">Yes</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label for="has_builtin_software" class="form-label">Built-in software included</label>
+                <select id="has_builtin_software" name="has_builtin_software" class="form-select" data-default="0" required>
+                  <option value="0">No</option>
+                  <option value="1">Yes</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <button id="submit-button" class="btn btn-predict w-100" type="submit">
+            <span>Estimate laptop price</span><span aria-hidden="true">→</span>
+          </button>
+        </form>
+      </div>
+
+      <aside class="col-lg-4">
+        <div id="result-panel" class="result-panel" aria-live="polite">
+          <div class="result-icon" aria-hidden="true">₹</div>
+          <p class="eyebrow">YOUR ESTIMATE</p>
+          <p class="result-placeholder">Your predicted price will appear here once you enter the laptop details.</p>
+          <div id="result-content" class="d-none">
+            <p class="result-price" id="result-price"></p>
+            <p class="result-currency">Estimated market price · INR</p>
+          </div>
+          <div class="result-rule"></div>
+          <p class="fine-print">This is an estimate, not a quote. Actual prices vary by seller, condition, availability, and configuration. Predictions are based on the model and data bundled with this project.</p>
+        </div>
+        <div class="model-note">
+          <span class="note-mark">i</span>
+          <p><strong>About this model</strong><br>The project’s selected XGBoost regressor was trained on historical laptop listings. It estimates relationships between specifications and price; results may be less reliable for configurations unlike those in its training data.</p>
+        </div>
+      </aside>
+    </div>
+    <footer>BUILT FOR BETTER BUYING DECISIONS <span>·</span> LAPTOP PRICE PREDICTOR <a href="https://ospprofilewebsite.vercel.app/">VISIT MY PROFILE</a></footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

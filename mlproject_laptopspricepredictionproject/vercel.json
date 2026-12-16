@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/app.py": {
+      "maxDuration": 30,
+      "includeFiles": "{LaptopPricePredictionModel.pkl,cleaned_laptops.csv}",
+      "excludeFiles": "{**/*.ipynb,**/*.pdf,laptops.csv,.ipynb_checkpoints/**}"
+    }
+  }
+}

@@ -1,0 +1,833 @@
+brand,processor_brand,processor_family,processor_generation,ram_gb,ram_type,ssd_gb,operating_system,display_inches,gpu,warranty_years,touchscreen,has_builtin_software,price
+DELL,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,15.6,Integrated,1.0,0,0,37990
+HP,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,14.0,Other,1.0,0,0,35490
+LENOVO,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,33999
+HP,Intel,Core i3,12.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,45490
+ASUS,Intel,Core i3,10.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,33990
+ASUS,AMD,Ryzen 7,11.0,8,DDR4,512.0,Windows 11,17.3,Other,1.0,0,0,67990
+ASUS,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,17.3,Other,1.0,0,0,52990
+ASUS,AMD,Ryzen 5,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,1,47990
+HP,AMD,Ryzen 5,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,49123
+HP,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,57499
+HP,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,62990
+HP,AMD,Ryzen 3,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,1,29990
+Other,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,39990
+LENOVO,Intel,Celeron,11.0,8,DDR4,256.0,Windows 11,15.6,Other,2.0,0,0,27799
+ACER,AMD,Ryzen 3,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,0,26990
+ASUS,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,35990
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,54990
+INFINIX,Intel,Celeron,11.0,4,LPDDR4X,128.0,Windows 11,14.0,Other,1.0,0,0,20990
+HP,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,1,39990
+ASUS,Intel,Celeron,11.0,4,DDR4,256.0,Windows 11,14.0,Other,1.0,0,0,23990
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,51990
+HP,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,40950
+ASUS,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,1,40990
+LENOVO,AMD,Other,11.0,4,DDR4,512.0,DOS,14.0,Other,1.0,0,0,18990
+ASUS,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,1,0,39990
+ASUS,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,1,38990
+APPLE,Apple,Apple M Series,11.0,8,DDR4,256.0,Mac OS,13.3,Other,1.0,0,1,86990
+DELL,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,15.6,Integrated,1.0,0,0,41990
+HP,AMD,Other,11.0,8,DDR4,256.0,Windows 11,14.0,Other,1.0,0,0,25990
+HP,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,52990
+DELL,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,15.6,Integrated,1.0,0,0,65990
+ACER,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,40990
+ASUS,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,46990
+ASUS,Intel,Core i7,12.0,16,DDR5,1024.0,Windows 11,17.3,Other,1.0,0,0,109990
+LENOVO,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,52990
+ASUS,Intel,Core i5,12.0,16,LPDDR5,512.0,Windows 11,14.0,Other,1.0,0,1,85990
+LENOVO,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,2.0,0,1,36900
+ASUS,Intel,Core i5,11.0,16,LPDDR4X,512.0,Windows 11,14.0,Other,1.0,1,1,74990
+ASUS,AMD,Ryzen 7,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,77990
+LENOVO,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,70990
+MSI,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,49990
+ASUS,Intel,Core i7,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,54990
+ASUS,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,58990
+HP,AMD,Ryzen 3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,36990
+ASUS,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,70990
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,45123
+MSI,Intel,Core i7,11.0,16,DDR4,512.0,Windows 10,15.6,NVIDIA RTX,2.0,0,0,85990
+HP,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,14.0,Other,1.0,0,1,58499
+ASUS,Intel,Core i5,11.0,16,DDR4,256.0,Windows 11,15.6,Other,1.0,0,1,64990
+HP,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,14.0,Other,1.0,0,1,68990
+HP,AMD,Ryzen 3,11.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,28490
+ASUS,Intel,Core i5,12.0,8,DDR5,512.0,Windows 11,15.6,Other,1.0,0,1,76990
+LENOVO,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,14.0,Other,2.0,0,1,36490
+ASUS,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,1,53990
+HP,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,69990
+DELL,Intel,Core i5,12.0,8,DDR4,256.0,Windows 11,15.6,Integrated,1.0,0,0,54990
+ASUS,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,56990
+LENOVO,Intel,Core i3,10.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,0,33990
+ASUS,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,64990
+ASUS,Intel,Core i7,12.0,16,DDR5,1024.0,Windows 11,15.6,NVIDIA RTX,1.0,0,0,95990
+LENOVO,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,15.6,Other,2.0,0,0,33990
+ACER,AMD,Ryzen 7,11.0,16,DDR4,256.0,Windows 10,15.6,Other,1.0,0,1,94990
+MSI,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,15.6,NVIDIA RTX,2.0,0,0,76990
+ASUS,Intel,Core i5,12.0,16,LPDDR5,512.0,Windows 11,14.0,Other,1.0,1,0,85990
+HP,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,1,62499
+APPLE,Apple,Apple M Series,11.0,16,DDR4,256.0,Mac OS,13.3,Other,1.0,0,1,112900
+HP,AMD,Ryzen 5,11.0,16,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,61990
+ASUS,Intel,Core i7,12.0,16,DDR5,1024.0,Windows 11,15.6,Other,1.0,0,0,118990
+ASUS,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,17.3,Other,1.0,0,0,88990
+LENOVO,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,2.0,0,1,41490
+APPLE,Apple,Apple M Series,11.0,16,DDR4,256.0,Mac OS,13.3,Other,1.0,0,1,105990
+LENOVO,Intel,Core i3,10.0,8,DDR4,256.0,Windows 11,15.6,Other,2.0,0,0,33990
+DELL,Intel,Core i3,10.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,36990
+SAMSUNG,Qualcomm,Snapdragon,11.0,4,LPDDR4X,512.0,Windows 11,15.6,Other,1.0,0,0,32990
+APPLE,Apple,Apple M Series,11.0,8,DDR4,256.0,Mac OS,13.3,Other,1.0,0,1,86990
+DELL,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,16.0,Other,1.0,0,1,99693
+ASUS,Intel,Core i3,10.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,33990
+APPLE,Apple,Apple M Series,11.0,8,UNIFIED MEMORY,256.0,Mac OS,13.6,Other,1.0,0,1,112490
+ASUS,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,48990
+LENOVO,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,15.6,Other,2.0,0,0,58490
+HP,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,72990
+ASUS,Intel,Core i5,11.0,16,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,56990
+DELL,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,15.6,Integrated,1.0,0,0,39990
+ASUS,Intel,Celeron,11.0,4,LPDDR4,512.0,Chrome OS,15.6,Other,1.0,0,0,17990
+LENOVO,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,NVIDIA GTX,1.0,0,0,54990
+ASUS,Intel,Core i5,10.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,54990
+ASUS,AMD,Ryzen 7,11.0,16,DDR5,1024.0,Windows 11,15.6,Other,1.0,0,1,124990
+DELL,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,44890
+MSI,Intel,Core i7,12.0,16,DDR4,512.0,Windows 11,16.0,NVIDIA RTX,2.0,0,1,99990
+ASUS,AMD,Ryzen 7,11.0,16,DDR4,1024.0,Windows 11,15.6,Other,1.0,0,1,85990
+ASUS,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,45990
+ACER,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,33990
+INFINIX,Intel,Core i3,11.0,8,LPDDR4X,256.0,Windows 11,15.6,Other,1.0,0,0,37990
+MSI,AMD,Ryzen 7,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,79990
+APPLE,Apple,Apple M Series,11.0,16,UNIFIED MEMORY,512.0,Mac OS,13.6,Other,1.0,0,1,159000
+ACER,AMD,Other,11.0,4,DDR4,256.0,Windows 11,14.0,Other,1.0,0,1,22990
+DELL,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,15.6,Integrated,1.0,0,0,57990
+MSI,Intel,Core i7,12.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,67990
+ASUS,AMD,Ryzen 7,11.0,16,DDR5,1024.0,Windows 11,15.6,Other,1.0,0,1,129990
+ACER,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,15.6,NVIDIA GTX,1.0,0,1,61990
+ASUS,Intel,Core i5,10.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,45990
+ASUS,Intel,Core i5,11.0,8,LPDDR4X,512.0,Windows 11,14.0,Other,1.0,1,1,74990
+APPLE,Apple,Apple M Series,11.0,8,UNIFIED MEMORY,512.0,Mac OS,13.3,Other,1.0,0,1,149900
+ASUS,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,89990
+HP,AMD,Ryzen 5,11.0,16,DDR4,512.0,Windows 11,14.0,Other,1.0,0,1,59815
+ASUS,Intel,Core i3,11.0,8,LPDDR4X,256.0,Windows 11,15.6,Other,1.0,1,0,42990
+APPLE,Apple,Apple M Series,11.0,8,DDR4,256.0,Mac OS,13.3,Other,1.0,0,1,86990
+ASUS,Intel,Core i5,12.0,16,Unknown,512.0,Windows 11,15.6,Other,1.0,0,0,66990
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,64990
+ASUS,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,39990
+ASUS,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,1,1,51990
+ASUS,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,1,53990
+DELL,Intel,Core i3,10.0,4,DDR4,256.0,Windows 11,14.0,Other,1.0,0,1,42490
+LENOVO,Intel,Core i3,10.0,4,DDR4,256.0,Windows 11,14.0,Other,1.0,0,0,31990
+ASUS,AMD,Ryzen 5,11.0,16,DDR4,512.0,Windows 11,16.0,Other,1.0,0,1,54990
+MSI,Intel,Core i5,11.0,8,DDR4,512.0,Windows 10,15.6,RTX 3050,2.0,0,0,56990
+ASUS,Intel,Core i3,12.0,8,DDR4,256.0,Windows 11,14.0,Other,1.0,0,0,38990
+ASUS,Intel,Core i5,10.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,46990
+LENOVO,Intel,Core i5,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,59990
+DELL,AMD,Ryzen 3,11.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,33990
+HP,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,1,0,77990
+MSI,Intel,Core i5,11.0,8,DDR4,512.0,Windows 10,15.6,GTX 1650 ,2.0,0,0,52990
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,NVIDIA GTX,1.0,0,0,60000
+HP,Intel,Core i7,12.0,8,DDR4,512.0,Windows 11,15.6,NVIDIA RTX,1.0,0,0,85990
+LENOVO,Intel,Core i5,10.0,8,DDR4,512.0,Windows 11,15.6,RTX 3050,1.0,0,0,79490
+HP,Intel,Core i7,12.0,16,DDR4,1024.0,Windows 11,14.0,Other,1.0,0,1,84990
+APPLE,Apple,Apple M Series,11.0,16,DDR4,512.0,Mac OS,13.3,Other,1.0,0,1,125990
+ASUS,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,79990
+ASUS,Intel,Core i3,11.0,8,LPDDR4X,512.0,Windows 11,15.6,Other,1.0,1,1,46990
+ASUS,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,54990
+HP,Intel,Core i7,12.0,16,DDR4,1024.0,Windows 11,15.6,Other,1.0,0,1,85990
+DELL,Intel,Core i3,10.0,4,DDR4,256.0,Windows 10,15.0,Other,1.0,0,1,39852
+APPLE,Apple,Apple M Series,11.0,8,DDR4,512.0,Mac OS,13.3,Other,1.0,0,1,110900
+ASUS,AMD,Ryzen 5,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,54990
+HP,Intel,Core i7,12.0,16,LPDDR4X,1024.0,Windows 11,13.3,Other,1.0,1,0,109990
+ASUS,Intel,Core i5,11.0,8,LPDDR4X,512.0,Windows 11,14.0,Other,1.0,1,1,74990
+ASUS,Intel,Core i3,12.0,8,Unknown,512.0,Windows 11,15.6,Other,1.0,0,0,50990
+INFINIX,Intel,Core i3,11.0,8,LPDDR4X,512.0,Windows 11,15.6,Other,1.0,0,0,38990
+ACER,AMD,Ryzen 5,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,56990
+DELL,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,RTX 3050,1.0,0,0,65990
+APPLE,Apple,Apple M Series,11.0,8,UNIFIED MEMORY,256.0,Mac OS,13.3,Other,1.0,0,1,129900
+HP,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,15.6,NVIDIA GTX,1.0,0,0,67990
+APPLE,Apple,Apple M Series,11.0,16,UNIFIED MEMORY,512.0,Mac OS,13.3,Other,1.0,0,1,168900
+INFINIX,Intel,Core i3,10.0,8,LPDDR4X,256.0,Windows 11,14.0,Other,1.0,0,0,32990
+HP,Intel,Core i5,12.0,8,LPDDR4X,512.0,Windows 11,13.3,Other,1.0,1,0,79990
+DELL,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,15.6,Integrated,1.0,0,0,80490
+DELL,Intel,Core i5,12.0,16,DDR5,512.0,Windows 11,13.3,Other,1.0,0,0,76490
+DELL,AMD,Ryzen 3,11.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,38990
+INFINIX,Intel,Core i7,11.0,16,LPDDR4X,512.0,Windows 11,15.6,Other,1.0,0,0,57990
+DELL,AMD,Ryzen 7,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,59990
+ASUS,Intel,Core i5,11.0,8,LPDDR4X,512.0,Windows 11,15.6,Other,1.0,1,0,61990
+LENOVO,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,64990
+ASUS,Intel,Other,11.0,8,DDR4,256.0,Windows 11,14.0,Other,1.0,0,0,27990
+SAMSUNG,Intel,Core i5,12.0,8,LPDDR4X,512.0,Windows 11,15.6,Other,1.0,0,0,85990
+ACER,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,51990
+APPLE,Apple,Apple M Series,11.0,8,UNIFIED MEMORY,512.0,Mac OS,13.6,Other,1.0,0,1,149900
+APPLE,Apple,Apple M Series,11.0,16,UNIFIED MEMORY,256.0,Mac OS,13.3,Other,1.0,0,1,149000
+HP,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,75990
+HP,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,54990
+ASUS,Intel,Core i5,12.0,16,LPDDR5,512.0,Windows 11,15.6,Other,1.0,0,0,89990
+HP,Intel,Core i3,11.0,8,DDR4,256.0,Windows 10,14.0,Other,1.0,0,1,40490
+REALME,Intel,Core i3,11.0,8,DDR4,256.0,Windows 10,14.0,Other,1.0,0,0,46990
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,NVIDIA GTX,1.0,0,0,62990
+DELL,Intel,Core i5,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,73890
+DELL,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,15.6,Integrated,1.0,0,0,74990
+MSI,Intel,Core i7,11.0,16,DDR4,1024.0,Windows 10,15.6,RTX 306,1.0,0,0,113990
+REALME,Intel,Core i5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,59990
+ASUS,Intel,Core i3,12.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,1,47990
+HP,Intel,Core i7,12.0,16,DDR4,1024.0,Windows 11,14.0,Other,1.0,0,1,91990
+ASUS,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,14.1,Other,1.0,0,1,39834
+ASUS,AMD,Ryzen 7,11.0,16,DDR5,1024.0,Windows 11,15.6,Other,1.0,0,0,157990
+ASUS,Intel,Core i5,10.0,8,DDR4,1024.0,Windows 11,15.6,NVIDIA GTX,1.0,0,0,65990
+LENOVO,AMD,Ryzen 3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,2.0,0,0,37990
+LENOVO,Intel,Celeron,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,0,29880
+MSI,Intel,Core i7,12.0,16,DDR4,512.0,Windows 11,15.6,NVIDIA RTX,2.0,0,1,104990
+HP,AMD,Ryzen 7,11.0,8,DDR4,512.0,Windows 11,16.1,AMD Radeon,1.0,0,0,75990
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,1,46123
+ACER,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,49990
+LENOVO,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,58490
+ACER,AMD,Ryzen 5,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,63990
+HP,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,74990
+ASUS,AMD,Ryzen 9,11.0,16,DDR5,1024.0,Windows 11,15.6,Other,1.0,0,0,161990
+LENOVO,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,15.6,Other,2.0,0,0,61490
+HP,Intel,Core i7,12.0,16,DDR4,1024.0,Windows 11,15.6,Other,1.0,1,0,109990
+LENOVO,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,64990
+ASUS,Intel,Celeron,11.0,4,LPDDR4,512.0,Chrome OS,11.6,Other,1.0,1,0,15990
+DELL,Intel,Core i7,12.0,16,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,104890
+ASUS,Intel,Core i9,12.0,32,LPDDR5,1024.0,Windows 11,14.0,Other,1.0,1,1,159990
+ASUS,AMD,Ryzen 5,11.0,8,DDR4,1024.0,Windows 11,15.6,Other,1.0,0,0,59990
+HP,AMD,Ryzen 3,3.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,28790
+LENOVO,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,2.0,0,0,55490
+LENOVO,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,14.0,Other,2.0,0,1,50990
+DELL,AMD,Ryzen 3,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,0,34990
+MSI,Intel,Core i7,11.0,16,DDR4,1024.0,Windows 10,15.6,NVIDIA RTX,2.0,0,0,129990
+HP,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,1,39490
+HP,AMD,Ryzen 7,11.0,16,DDR5,512.0,Windows 11,16.1,AMD Radeon,1.0,0,1,108290
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,NVIDIA RTX,1.0,0,1,69990
+DELL,AMD,Ryzen 3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,43990
+HP,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,1,1,55497
+HP,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,14.0,Other,1.0,1,0,77070
+MSI,Intel,Core i7,12.0,8,DDR4,512.0,Windows 11,15.6,NVIDIA RTX,2.0,0,1,80990
+DELL,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,89902
+APPLE,Apple,Apple M Series,11.0,8,DDR4,512.0,Mac OS,13.3,Other,1.0,0,1,117900
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,61990
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,52490
+HP,AMD,Ryzen 7,11.0,8,DDR4,512.0,Windows 11,15.6,NVIDIA RTX,1.0,0,0,78990
+ASUS,Intel,Core i3,11.0,8,LPDDR4X,256.0,Windows 11,15.6,Other,1.0,1,0,42990
+DELL,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,44890
+HP,Intel,Core i7,12.0,16,DDR4,512.0,Windows 11,14.0,Other,1.0,1,0,89990
+ASUS,AMD,Ryzen 7,11.0,16,DDR5,1024.0,Windows 11,16.0,Other,1.0,1,0,151990
+DELL,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,14.96,RTX 3050,1.0,0,1,70990
+HP,Intel,Core i3,10.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,40800
+DELL,Intel,Core i5,11.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,1,56400
+APPLE,Apple,Apple M Series,11.0,16,UNIFIED MEMORY,512.0,Mac OS,14.0,Other,1.0,0,0,199900
+MSI,Intel,Core i7,12.0,16,DDR4,1024.0,Windows 11,15.6,RTX 3070,2.0,0,0,134990
+ASUS,Intel,Core i5,10.0,16,DDR4,512.0,Windows 11,14.0,Other,1.0,0,1,48990
+ASUS,Intel,Core i5,12.0,16,DDR5,512.0,Windows 11,17.3,Other,1.0,0,0,94990
+DELL,Intel,Core i3,10.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,41990
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,59990
+DELL,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,43500
+APPLE,Apple,Apple M Series,11.0,8,UNIFIED MEMORY,256.0,Mac OS,13.6,Other,1.0,0,1,113490
+LENOVO,AMD,Ryzen 5,11.0,8,DDR4,256.0,Windows 10,15.6,Other,1.0,0,0,62490
+ASUS,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,37990
+DELL,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,44990
+APPLE,Apple,Apple M Series,11.0,8,UNIFIED MEMORY,256.0,Mac OS,13.6,Other,1.0,0,1,113990
+HP,Intel,Core i5,11.0,8,DDR4,256.0,Chrome OS,14.0,Other,1.0,0,1,56340
+DELL,Intel,Core i5,11.0,16,DDR4,512.0,Windows 10,15.3,Other,1.0,0,1,71890
+DELL,Intel,Core i7,11.0,16,DDR4,512.0,Windows 11,15.6,RTX 3050 TI,1.0,0,0,101990
+HP,Intel,Core i7,12.0,16,LPDDR4X,512.0,Windows 11,13.3,Other,1.0,1,0,102123
+HP,Intel,Celeron,11.0,4,LPDDR4,512.0,Chrome OS,14.0,Other,1.0,1,0,23990
+HP,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,1,0,84990
+HP,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,1,72999
+ASUS,AMD,Ryzen 9,11.0,16,DDR5,1024.0,Windows 11,15.6,Other,1.0,0,1,174990
+DELL,Intel,Core i9,12.0,16,DDR4,1024.0,Windows 11,15.6,RTX 3060,1.0,0,0,151990
+ACER,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,15.6,GTX 165,1.0,0,0,57990
+ASUS,Intel,Core i3,12.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,1,0,45990
+LENOVO,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,2.0,0,0,45490
+MSI,AMD,Ryzen 9,5.0,16,DDR4,1024.0,Windows 11,15.6,Other,1.0,0,0,119990
+ASUS,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,60990
+APPLE,Apple,Apple M Series,11.0,16,DDR4,512.0,Mac OS,13.3,Other,1.0,0,1,132900
+ASUS,Intel,Core i3,12.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,1,47990
+DELL,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,87701
+ACER,AMD,Ryzen 5,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,0,61490
+APPLE,Apple,Apple M Series,11.0,8,UNIFIED MEMORY,512.0,Mac OS,13.6,Other,1.0,0,1,139000
+HP,Intel,Core i7,12.0,16,LPDDR4X,512.0,Windows 11,16.0,Other,1.0,1,0,138999
+DELL,Intel,Core i7,12.0,16,LPDDR4,512.0,Windows 11,13.3,Other,1.0,0,0,89890
+HP,AMD,Ryzen 3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,34190
+ASUS,AMD,Ryzen 9,11.0,16,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,99990
+DELL,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,64490
+ACER,Intel,Other,11.0,4,DDR4,256.0,Windows 11,14.0,Other,1.0,0,0,26490
+DELL,Intel,Core i5,12.0,8,DDR5,512.0,Windows 11,15.6,RTX 3050,1.0,0,0,84490
+ASUS,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,17.3,Other,1.0,0,0,64490
+ACER,Intel,Core i5,11.0,8,DDR4,256.0,Windows 10,15.6,Other,1.0,0,1,60090
+LENOVO,Intel,Core i7,10.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,70890
+ASUS,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,40990
+LENOVO,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,2.0,0,1,48990
+LENOVO,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,0,37490
+HP,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,1,39890
+INFINIX,Intel,Core i5,11.0,16,LPDDR4X,512.0,Windows 11,15.6,Other,1.0,0,0,49990
+APPLE,Apple,Apple M Series,11.0,8,UNIFIED MEMORY,256.0,Mac OS,13.3,Other,1.0,0,1,121990
+LENOVO,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,0,37890
+ASUS,AMD,Ryzen 9,11.0,16,DDR4,1024.0,Windows 10,15.6,Other,1.0,0,1,154990
+ASUS,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,14.0,Other,1.0,1,0,66990
+ASUS,AMD,Ryzen 7,11.0,16,DDR4,1024.0,Windows 11,15.6,Other,1.0,0,0,146990
+HP,Intel,Core i7,12.0,32,DDR5,1024.0,Windows 11,17.3,RTX 3070 TI,1.0,0,0,199999
+DELL,Intel,Core i3,12.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,49490
+HP,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,14.0,Other,1.0,1,0,71990
+ASUS,Intel,Core i7,12.0,16,LPDDR5,512.0,Windows 11,13.4,Other,1.0,1,0,151990
+DELL,AMD,Ryzen 5,11.0,16,Unknown,512.0,Windows 10,15.6,RTX 3050,1.0,0,0,74890
+ASUS,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,39990
+ASUS,Intel,Core i7,11.0,16,LPDDR4X,512.0,Windows 11,13.3,Other,1.0,1,0,104990
+LENOVO,Intel,Core i5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,58900
+LENOVO,AMD,Ryzen 7,11.0,16,DDR4,1024.0,Windows 11,16.0,Other,3.0,0,1,139990
+MSI,Intel,Core i7,12.0,16,DDR5,1024.0,Windows 11,17.3,RTX 3070 TI,2.0,0,0,170990
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,54990
+ACER,AMD,Ryzen 5,11.0,16,DDR4,256.0,Windows 11,15.6,Other,1.0,0,0,91490
+Other,Intel,Core i7,12.0,16,DDR4,1024.0,Windows 11,15.6,Other,2.0,0,0,163953
+DELL,Intel,Core i5,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,49903
+APPLE,Apple,Apple M Series,11.0,16,UNIFIED MEMORY,512.0,Mac OS,14.2,Other,1.0,0,1,183990
+DELL,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,61990
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,16.1,Other,1.0,0,1,77990
+HP,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,41997
+APPLE,Apple,Apple M Series,11.0,16,UNIFIED MEMORY,512.0,Mac OS,13.6,Other,1.0,0,1,159000
+DELL,AMD,Ryzen 3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,39990
+ASUS,AMD,Ryzen 3,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,0,33990
+ASUS,AMD,Ryzen 7,11.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,1,57990
+SAMSUNG,Intel,Core i5,12.0,8,LPDDR4X,256.0,Windows 11,15.6,Other,1.0,0,0,59990
+ASUS,Intel,Core i5,11.0,16,LPDDR4X,512.0,Windows 11,13.3,Other,1.0,1,0,83990
+ASUS,AMD,Ryzen 7,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,76990
+Other,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,15.6,Other,2.0,0,0,109990
+HP,AMD,Ryzen 9,11.0,32,DDR5,1024.0,Windows 11,16.1,AMD Radeon,1.0,0,0,154990
+HP,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,62999
+DELL,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,43490
+ACER,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,15.6,RTX 305,1.0,0,0,64990
+DELL,AMD,Ryzen 5,11.0,16,DDR4,512.0,Windows 11,15.6,RTX 3050 ,1.0,0,0,74890
+INFINIX,Intel,Core i7,10.0,16,LPDDR4X,512.0,Windows 11,14.0,Other,1.0,0,0,51990
+APPLE,Apple,Apple M Series,11.0,8,UNIFIED MEMORY,512.0,Mac OS,13.6,Other,1.0,0,1,139000
+HP,AMD,Ryzen 7,11.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,1,60990
+ASUS,Intel,Core i7,12.0,16,DDR5,512.0,Windows 11,15.6,Other,1.0,0,0,100990
+ASUS,AMD,Ryzen 7,11.0,16,DDR5,1024.0,Windows 11,15.6,Other,1.0,0,0,162990
+MSI,Intel,Core i7,10.0,16,DDR4,256.0,Windows 10,15.6,Other,1.0,0,0,130990
+ASUS,AMD,Ryzen 9,11.0,32,LPDDR5,1024.0,Windows 11,13.4,Other,1.0,1,1,171990
+LENOVO,Intel,Celeron,11.0,4,LPDDR4,256.0,DOS,15.6,Other,1.0,0,0,19990
+ASUS,AMD,Ryzen 9,11.0,16,DDR4,1024.0,Windows 10,15.6,Other,1.0,0,0,129990
+INFINIX,Intel,Core i5,10.0,8,LPDDR4X,512.0,Windows 11,14.0,Other,1.0,0,0,47999
+DELL,Intel,Core i3,10.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,1,45890
+DELL,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,RTX 3050 ,1.0,0,0,71990
+ACER,Intel,Core i9,11.0,16,DDR4,1024.0,Windows 11,15.6,Other,1.0,0,0,119990
+ASUS,Intel,Core i3,12.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,42940
+HP,Intel,Core i7,11.0,16,DDR4,1024.0,Windows 11,16.1,RTX 3050TI,1.0,0,0,99999
+LENOVO,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,1,1,61990
+HP,AMD,Ryzen 3,4.0,8,DDR4,512.0,Windows 10,15.6,GTX 1650,1.0,0,0,60990
+DELL,AMD,Ryzen 5,11.0,8,DDR4,256.0,Windows 10,15.6,Other,1.0,0,1,44990
+HP,Intel,Core i7,12.0,16,DDR4,512.0,Windows 11,15.6,RTX 3050,1.0,0,0,92090
+INFINIX,Intel,Core i5,10.0,8,LPDDR4X,512.0,Windows 11,14.0,Other,1.0,0,0,44990
+DELL,AMD,Ryzen 3,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,1,36680
+LENOVO,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,65990
+MSI,AMD,Ryzen 7,11.0,16,DDR4,1024.0,Windows 10,15.6,AMD Radeon,1.0,0,1,114990
+APPLE,Apple,Apple M Series,11.0,8,UNIFIED MEMORY,512.0,Mac OS,13.6,Other,1.0,0,1,149900
+ASUS,AMD,Ryzen 9,11.0,16,DDR4,1024.0,Windows 11,15.6,Other,1.0,0,1,139990
+ASUS,AMD,Ryzen 5,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,54990
+APPLE,Intel,Core i5,8.0,8,DDR3,512.0,Mac OS,13.3,Other,1.0,0,1,162990
+DELL,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,71149
+DELL,Intel,Core i7,11.0,16,DDR4,512.0,Windows 10,15.6,Other,1.0,1,1,89890
+DELL,AMD,Ryzen 5,11.0,16,DDR4,512.0,Windows 11,16.0,Other,1.0,0,1,66990
+ASUS,Intel,Other,11.0,8,DDR4,256.0,Windows 11,14.1,Other,1.0,0,1,28990
+APPLE,Apple,Apple M Series,11.0,16,UNIFIED MEMORY,256.0,Mac OS,13.6,Other,1.0,0,1,139000
+INFINIX,Intel,Core i3,10.0,8,LPDDR4X,256.0,Windows 11,14.0,Other,1.0,0,0,37999
+MSI,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,15.6,RTX 305,2.0,0,0,85990
+LENOVO,Intel,Core i7,10.0,8,LPDDR4X,512.0,Windows 10,14.0,Other,1.0,0,1,87850
+DELL,Intel,Core i3,11.0,8,DDR4,256.0,Windows 10,14.0,Other,1.0,0,0,42907
+ASUS,Intel,Core i9,12.0,16,LPDDR5,1024.0,Windows 11,13.4,Other,1.0,1,0,181990
+MSI,Intel,Core i3,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,48790
+MSI,Intel,Core i7,10.0,32,DDR4,512.0,Windows 10,15.6,Other,2.0,0,1,156090
+HP,Intel,Core i7,12.0,16,DDR5,1024.0,Windows 11,16.1,RTX 3060,1.0,0,1,155490
+ACER,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,68990
+ASUS,Intel,Core i5,11.0,8,DDR4,1024.0,Windows 11,15.6,RTX 3050,1.0,0,0,85990
+DELL,Intel,Core i3,10.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,1,42590
+ASUS,Intel,Core i5,10.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,42990
+ASUS,Intel,Core i7,11.0,16,DDR4,1024.0,Windows 10,15.6,Other,1.0,0,0,98990
+HP,Intel,Core i7,12.0,16,DDR4,512.0,Windows 11,15.6,RTX 3050TI,1.0,0,0,95990
+DELL,Intel,Core i5,11.0,8,LPDDR4X,1024.0,Windows 10,13.3,Other,1.0,0,0,78174
+APPLE,Apple,Apple M Series,11.0,16,UNIFIED MEMORY,256.0,Mac OS,13.3,Other,1.0,0,1,149000
+APPLE,Apple,Apple M Series,11.0,8,UNIFIED MEMORY,512.0,Mac OS,13.6,Other,1.0,0,1,139490
+HP,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,43250
+ASUS,AMD,Ryzen 3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,34990
+MSI,Intel,Core i5,9.0,16,DDR4,512.0,Windows 10,15.6,GTX 166,2.0,0,1,74990
+DELL,Intel,Core i3,12.0,8,DDR4,512.0,Windows 11,14.0,Integrated,1.0,0,0,78145
+DELL,Intel,Core i3,12.0,8,DDR4,256.0,Windows 11,14.0,Integrated,1.0,0,0,73735
+DELL,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,14.0,Other,1.0,1,0,116363
+APPLE,Apple,Apple M Series,11.0,16,UNIFIED MEMORY,256.0,Mac OS,13.6,Other,1.0,0,1,137900
+ASUS,Intel,Core i5,12.0,16,DDR5,512.0,Windows 11,13.4,Other,1.0,1,1,116990
+LENOVO,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,15.6,Other,2.0,0,1,39990
+ACER,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,55990
+DELL,Intel,Core i5,11.0,16,DDR4,512.0,Windows 10,14.0,Other,1.0,0,1,69890
+ASUS,AMD,Ryzen 9,11.0,16,DDR5,1024.0,Windows 11,15.6,Other,1.0,0,0,189990
+DELL,AMD,Ryzen 5,11.0,8,Unknown,512.0,Windows 10,15.6,RTX 3050 ,1.0,0,0,72790
+HP,AMD,Ryzen 7,11.0,8,DDR4,512.0,Windows 11,16.1,NVIDIA RTX,1.0,0,1,78990
+DELL,Intel,Core i3,11.0,8,DDR4,256.0,Windows 10,15.6,Other,1.0,0,1,43146
+ASUS,Intel,Core i7,11.0,16,DDR4,1024.0,Windows 10,16.0,Other,1.0,0,1,124990
+DELL,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,68146
+DELL,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,59390
+ASUS,Intel,Core i7,12.0,16,DDR5,1024.0,Windows 11,17.3,Other,1.0,0,0,114990
+ASUS,AMD,Ryzen 5,10.0,16,DDR4,512.0,Windows 11,16.0,Other,1.0,0,0,54990
+ASUS,AMD,Ryzen 7,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,76490
+LENOVO,Intel,Core i7,10.0,16,DDR4,512.0,Windows 10,15.6,NVIDIA GTX,1.0,0,1,85490
+DELL,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,15.6,RTX 3050 ,1.0,0,0,88490
+ASUS,Intel,Core i5,10.0,8,DDR4,512.0,Windows 10,14.0,Other,3.0,0,0,83990
+ASUS,AMD,Ryzen 7,11.0,16,DDR5,1024.0,Windows 11,16.0,Other,1.0,1,0,171990
+HP,AMD,Ryzen 7,11.0,8,DDR4,512.0,Windows 11,16.1,NVIDIA GTX,1.0,0,1,71990
+HP,AMD,Other,11.0,4,DDR4,256.0,DOS,15.6,Other,1.0,0,0,25612
+ASUS,AMD,Ryzen 9,11.0,8,DDR4,1024.0,Windows 10,14.0,Other,1.0,0,0,94990
+HP,AMD,Ryzen 5,11.0,16,DDR4,512.0,Windows 11,16.1,RTX 3060,1.0,1,0,92990
+DELL,Intel,Core i5,11.0,16,DDR4,512.0,Windows 11,14.0,Other,1.0,0,1,71900
+ASUS,AMD,Ryzen 7,10.0,16,DDR5,512.0,Windows 11,15.6,Other,1.0,0,0,96085
+ASUS,Intel,Core i5,10.0,8,LPDDR3,512.0,Windows 10,13.3,Other,1.0,0,1,79990
+DELL,AMD,Ryzen 7,11.0,16,DDR5,512.0,Windows 11,15.6,RTX 3050 ,1.0,0,0,101990
+ASUS,AMD,Ryzen 9,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,99990
+LENOVO,AMD,Ryzen 5,11.0,16,LPDDR4X,512.0,Windows 11,14.0,Other,1.0,1,0,61590
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,0,40264
+APPLE,Apple,Apple M Series,11.0,8,UNIFIED MEMORY,512.0,Mac OS,13.6,Other,1.0,0,1,137990
+APPLE,Apple,Apple M Series,11.0,8,DDR4,512.0,Mac OS,13.3,Other,1.0,0,1,109990
+ASUS,AMD,Ryzen 9,11.0,16,DDR4,1024.0,Windows 11,15.6,Other,1.0,0,0,174990
+DELL,Intel,Core i3,10.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,1,45060
+ASUS,Intel,Core i5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,45990
+ASUS,AMD,Ryzen 9,11.0,16,DDR4,1024.0,Windows 11,15.6,Other,1.0,0,0,177990
+Other,Intel,Core i5,11.0,16,DDR4,512.0,Windows 11,15.6,NVIDIA RTX,2.0,0,0,76990
+DELL,AMD,Ryzen 3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,38490
+APPLE,Apple,Apple M Series,11.0,16,UNIFIED MEMORY,256.0,Mac OS,13.6,Other,1.0,0,1,139000
+LENOVO,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,40699
+LENOVO,Intel,Core i5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,58900
+ASUS,AMD,Ryzen 7,10.0,16,DDR4,1024.0,Windows 11,15.6,NVIDIA RTX,1.0,0,0,115736
+DELL,Intel,Core i7,11.0,16,DDR4,512.0,Windows 10,15.6,Other,1.0,1,1,89890
+MSI,AMD,Ryzen 7,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,52990
+LENOVO,AMD,Other,11.0,4,DDR4,256.0,Windows 11,14.0,Other,1.0,0,1,27990
+ASUS,AMD,Ryzen 7,11.0,16,DDR5,1024.0,Windows 11,15.6,Other,1.0,0,0,137990
+HP,Intel,Core i5,11.0,16,DDR4,512.0,Windows 11,16.1,GTX 1650,1.0,1,0,75990
+ACER,Intel,Core i5,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,54990
+AVITA,Intel,Celeron,11.0,4,DDR4,128.0,Windows 11,14.1,Other,1.0,0,0,16990
+ASUS,AMD,Ryzen 7,7.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,81990
+LENOVO,AMD,Ryzen 3,11.0,4,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,31490
+MSI,Intel,Core i7,12.0,16,DDR4,1024.0,Windows 11,16.0,NVIDIA RTX,2.0,0,1,109990
+LENOVO,Intel,Core i7,11.0,16,DDR4,512.0,Windows 10,15.0,Other,1.0,0,1,140131
+HP,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,15.6,RTX 3050,1.0,0,0,77990
+DELL,AMD,Ryzen 7,11.0,16,DDR5,512.0,Windows 11,15.6,Other,1.0,0,0,105990
+Other,Intel,Core i7,10.0,16,Unknown,512.0,Windows 10,15.6,GTX 1660 ,1.0,0,0,199990
+DELL,Intel,Core i3,11.0,8,DDR4,256.0,Windows 10,14.96,Other,1.0,0,0,39990
+ASUS,AMD,Ryzen 7,11.0,16,DDR5,1024.0,Windows 11,15.6,Other,1.0,0,1,107990
+Other,Intel,Core i5,10.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,0,50490
+DELL,Intel,Core i7,12.0,16,DDR5,512.0,Windows 11,15.6,RTX 3060,1.0,0,0,161531
+MSI,Intel,Core i9,11.0,16,DDR4,1024.0,Windows 10,16.0,NVIDIA RTX,2.0,0,0,172990
+DELL,Intel,Core i5,12.0,8,DDR5,512.0,Windows 11,14.0,Other,1.0,1,0,85990
+ASUS,Intel,Core i7,12.0,16,DDR5,1024.0,Windows 11,16.0,Other,1.0,0,0,179990
+DELL,AMD,Ryzen 3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,42572
+ASUS,Intel,Core i7,12.0,16,LPDDR5,1024.0,Windows 11,14.5,Other,1.0,1,1,189990
+AVITA,Intel,Core i3,10.0,4,DDR4,256.0,Windows 10,14.0,Other,2.0,0,0,29990
+HP,Intel,Core i5,11.0,16,LPDDR4X,512.0,Windows 10,15.6,Other,1.0,1,1,99999
+ASUS,Intel,Core i7,7.0,8,DDR4,256.0,Windows 10,15.6,NVIDIA GTX,1.0,0,0,146490
+ACER,Intel,Core i5,7.0,8,Unknown,128.0,Windows 10,15.6,GTX 1050TI,1.0,0,0,129999
+DELL,Intel,Core i7,12.0,16,DDR5,512.0,Windows 11,15.6,RTX 3060,1.0,0,0,125990
+LENOVO,AMD,Ryzen 7,11.0,16,DDR4,2048.0,Windows 10,15.6,Other,1.0,0,1,137990
+ASUS,Intel,Core i3,12.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,1,0,45990
+INFINIX,Intel,Celeron,11.0,8,LPDDR4X,256.0,Windows 11,14.0,Other,1.0,0,0,29990
+ASUS,AMD,Ryzen 7,10.0,16,DDR4,1024.0,Windows 11,14.0,Other,1.0,0,0,160990
+ASUS,Intel,Core i5,10.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,63980
+MSI,Intel,Core i7,8.0,16,DDR4,512.0,Windows 10,15.6,RTX 2060,1.0,0,0,184790
+Other,Intel,Core i5,11.0,16,DDR4,512.0,Windows 11,15.6,NVIDIA RTX,2.0,0,0,73990
+ASUS,Intel,Core i5,12.0,16,DDR5,512.0,Windows 11,15.6,RTX 3050TI,1.0,0,0,95063
+DELL,Intel,Core i5,10.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,1,67246
+LENOVO,Intel,Core i3,10.0,8,DDR4,512.0,Windows 11,15.6,Other,2.0,0,1,38990
+ACER,AMD,Ryzen 7,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,59990
+HP,Intel,Core i5,7.0,8,DDR3,256.0,Windows 10,13.3,Other,1.0,0,1,60000
+LENOVO,Intel,Core i5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,72990
+LENOVO,Intel,Core i7,12.0,16,DDR4,512.0,Windows 11,16.0,RTX 3060,1.0,0,0,105990
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,52575
+LENOVO,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,49490
+MSI,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,57990
+HP,Intel,Core i7,12.0,16,DDR5,1024.0,Windows 11,16.1,RTX 3050,1.0,0,0,132765
+DELL,Intel,Core i5,11.0,16,DDR4,512.0,Windows 10,14.0,Other,1.0,0,0,69990
+DELL,Intel,Core i3,10.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,44890
+MSI,Intel,Core i3,12.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,44990
+ACER,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,57990
+HP,AMD,Ryzen 7,11.0,16,DDR4,1024.0,Windows 11,13.3,Other,1.0,1,0,98060
+ACER,Intel,Core i7,10.0,16,DDR4,2048.0,Windows 10,15.6,Other,1.0,0,1,159990
+DELL,Intel,Core i7,11.0,16,DDR4,512.0,Windows 11,15.6,RTX 3050TI,1.0,0,0,102990
+HP,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,81990
+ASUS,AMD,Ryzen 7,5.0,16,DDR4,1024.0,Windows 10,15.6,Other,1.0,0,1,89990
+DELL,Intel,Core i7,12.0,16,DDR5,512.0,Windows 11,15.6,RTX 3050 TI,1.0,0,0,104990
+ACER,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,15.6,NVIDIA RTX,1.0,0,0,73990
+LENOVO,Intel,Core i3,10.0,8,DDR4,256.0,Windows 10,15.6,Other,2.0,0,0,37890
+LENOVO,Intel,Core i3,10.0,4,DDR4,256.0,Windows 11,14.0,Other,2.0,0,0,35990
+Other,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,2.0,0,1,41990
+LENOVO,Intel,Core i3,11.0,4,DDR4,256.0,Windows 10,15.0,Other,1.0,0,1,38990
+ASUS,AMD,Ryzen 7,11.0,16,DDR5,512.0,Windows 11,15.6,Other,1.0,0,1,104990
+LENOVO,Intel,Core i5,11.0,16,DDR4,512.0,Windows 11,15.6,Other,2.0,0,0,59190
+DELL,AMD,Ryzen 7,11.0,16,Unknown,512.0,Windows 10,15.6,RTX 3050,1.0,0,0,93900
+MSI,Intel,Core i5,9.0,8,DDR4,512.0,Windows 10,15.6,GTX 1650,2.0,0,1,57999
+ACER,Intel,Core i7,12.0,16,DDR5,1024.0,Windows 11,15.6,Other,1.0,0,1,155490
+ACER,Intel,Core i3,11.0,4,DDR4,256.0,Windows 10,15.6,Other,1.0,0,1,38744
+ASUS,Intel,Core i7,12.0,16,LPDDR5,1024.0,Windows 11,14.5,Other,1.0,1,0,149990
+INFINIX,Intel,Core i3,10.0,8,LPDDR4X,512.0,Windows 11,14.0,Other,1.0,0,0,38990
+DELL,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,14.96,Other,1.0,0,1,42654
+INFINIX,Intel,Core i3,10.0,8,LPDDR4X,256.0,Windows 11,14.0,Other,1.0,0,0,35990
+ACER,Intel,Core i5,11.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,1,45990
+HP,AMD,Ryzen 5,11.0,8,DDR5,512.0,Windows 11,16.1,NVIDIA RTX,1.0,0,0,96579
+ACER,Intel,Core i5,8.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,99500
+ASUS,Intel,Celeron,11.0,4,DDR4,128.0,Windows 11,11.6,Other,1.0,0,0,22990
+LENOVO,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,90990
+ASUS,AMD,Ryzen 7,11.0,8,DDR4,1024.0,Windows 11,17.3,Other,1.0,0,0,83990
+ASUS,AMD,Ryzen 3,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,0,34490
+ASUS,Intel,Core i9,12.0,32,LPDDR5,1024.0,Windows 11,14.5,Other,1.0,1,1,179990
+ASUS,Intel,Core i5,10.0,8,DDR4,1024.0,Windows 11,15.6,Other,1.0,0,0,67461
+ASUS,Intel,Core i5,10.0,4,DDR4,512.0,Windows 10,14.0,Other,1.0,0,0,61249
+HP,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,1,73999
+DELL,Intel,Core i5,10.0,8,Unknown,512.0,Windows 10,15.6,GTX 1650,1.0,0,0,71990
+INFINIX,Intel,Core i3,11.0,8,LPDDR4X,512.0,Windows 11,15.6,Other,1.0,0,0,40990
+LENOVO,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,72490
+HP,AMD,Ryzen 7,11.0,16,DDR4,1024.0,Windows 10,15.6,Other,1.0,0,1,152000
+ASUS,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,1,42990
+HP,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,16.1,Other,1.0,0,0,99990
+HP,Intel,Core i7,11.0,16,DDR4,512.0,Windows 11,16.1,RTX 3060,1.0,0,1,104890
+HP,Intel,Core i5,10.0,16,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,97500
+HP,Intel,Other,11.0,8,DDR4,256.0,Windows 11,14.0,Other,1.0,0,1,30490
+DELL,Intel,Core i3,11.0,4,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,45990
+ACER,AMD,Ryzen 3,11.0,4,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,29990
+ACER,AMD,Ryzen 5,11.0,8,LPDDR4X,512.0,Windows 10,14.0,Other,1.0,0,1,59990
+ACER,Intel,Core i7,10.0,16,DDR4,2048.0,Windows 10,15.6,Other,1.0,0,1,150490
+ACER,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,59990
+LENOVO,AMD,Ryzen 3,11.0,8,DDR4,256.0,Windows 10,15.6,Other,1.0,0,1,37990
+MSI,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,15.6,AMD Radeon,1.0,0,0,52990
+ASUS,Intel,Core i7,10.0,8,DDR4,256.0,Windows 10,15.6,Other,1.0,0,1,87390
+HP,AMD,Ryzen 7,11.0,16,DDR5,512.0,Windows 11,16.1,NVIDIA RTX,1.0,0,0,111500
+ASUS,Intel,Core i5,12.0,16,LPDDR5,512.0,Windows 11,14.5,Other,1.0,1,1,124990
+HP,AMD,Other,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,29990
+ACER,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,1,0,79990
+ASUS,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,14.0,Other,1.0,0,1,35990
+ASUS,Intel,Core i5,10.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,0,62490
+HP,Intel,Core i5,10.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,54890
+LENOVO,Intel,Core i5,11.0,16,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,58226
+ASUS,Intel,Core i5,12.0,16,LPDDR5,512.0,Windows 11,14.0,Other,1.0,1,1,114990
+HP,Intel,Celeron,11.0,8,DDR4,256.0,Windows 11,14.0,Other,1.0,0,0,28990
+ASUS,Intel,Core i5,10.0,8,LPDDR3,512.0,Windows 10,14.0,Other,1.0,0,0,109990
+ASUS,Intel,Core i7,10.0,16,LPDDR3,1024.0,Windows 10,14.0,Other,1.0,0,0,154990
+INFINIX,Intel,Core i5,10.0,16,LPDDR4X,512.0,Windows 11,14.0,Other,1.0,0,0,49990
+HP,AMD,Ryzen 3,11.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,40390
+ASUS,AMD,Ryzen 7,4.0,8,DDR4,1024.0,Windows 10,14.0,Other,1.0,0,1,76990
+APPLE,Apple,Apple M Series,11.0,8,UNIFIED MEMORY,512.0,Mac OS,13.6,Other,1.0,0,1,139000
+ACER,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,67990
+DELL,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,42500
+ASUS,AMD,Ryzen 7,11.0,32,LPDDR5,1024.0,Windows 11,13.4,Other,1.0,1,0,177900
+ASUS,Intel,Core i7,11.0,16,LPDDR4X,1024.0,Windows 11,14.0,Other,1.0,1,1,89990
+MSI,Intel,Core i7,11.0,16,DDR4,512.0,Windows 10,15.6,NVIDIA RTX,1.0,0,0,106490
+DELL,Intel,Core i5,10.0,16,Unknown,512.0,Windows 10,15.6,GTX 1650,1.0,0,0,76990
+HP,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,0,40390
+DELL,Intel,Core i7,12.0,16,DDR5,512.0,Windows 11,14.0,NVIDIA RTX,1.0,0,0,176490
+INFINIX,Intel,Core i5,10.0,8,LPDDR4X,512.0,Windows 11,14.0,Other,1.0,0,0,42990
+ASUS,Intel,Core i7,12.0,16,DDR5,1024.0,Windows 11,15.6,Other,1.0,0,0,122990
+ASUS,Intel,Core i5,11.0,16,LPDDR4X,512.0,Windows 11,14.0,Other,1.0,1,1,79990
+ASUS,AMD,Ryzen 7,11.0,32,LPDDR5,1024.0,Windows 11,13.4,Other,1.0,1,0,167990
+ASUS,AMD,Ryzen 9,11.0,16,LPDDR5,1024.0,Windows 11,13.4,Other,1.0,1,1,151990
+DELL,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,15.6,RTX 3050,1.0,0,1,98990
+DELL,Intel,Core i5,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,0,68490
+DELL,Intel,Core i5,11.0,16,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,73890
+HP,Intel,Core i7,12.0,16,LPDDR4X,512.0,Windows 11,13.5,Other,1.0,0,0,124999
+DELL,Intel,Core i5,10.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,1,89619
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,74990
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,62990
+DELL,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,0,49490
+LENOVO,Intel,Core i3,10.0,4,DDR4,256.0,Windows 10,15.6,Other,1.0,0,1,40200
+DELL,Intel,Core i5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,70990
+DELL,Intel,Core i5,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,72990
+ASUS,AMD,Ryzen 7,11.0,16,LPDDR5,1024.0,Windows 11,13.4,Other,1.0,1,0,147990
+ASUS,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,87907
+DELL,Intel,Core i3,10.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,42990
+ASUS,AMD,Ryzen 7,11.0,16,DDR5,1024.0,Windows 11,15.6,Other,1.0,0,0,96990
+DELL,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,14.0,Integrated,1.0,0,0,76490
+LENOVO,AMD,Ryzen 5,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,71990
+ASUS,Intel,Core i5,10.0,8,DDR4,512.0,DOS,14.0,Other,1.0,0,0,69290
+HP,AMD,Ryzen 3,11.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,1,44900
+ASUS,Intel,Core i3,11.0,8,DDR4,256.0,Windows 10,15.6,Other,1.0,0,1,35990
+DELL,Intel,Core i3,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,43490
+INFINIX,Intel,Core i5,11.0,8,LPDDR4X,512.0,Windows 11,15.6,Other,1.0,0,0,47990
+ACER,Intel,Core i5,7.0,8,DDR3,256.0,Windows 10,13.3,Other,1.0,0,1,86867
+MSI,Intel,Core i7,12.0,16,DDR4,1024.0,Windows 11,15.6,RTX 3060,2.0,0,0,129490
+DELL,Intel,Core i5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,54990
+MSI,Intel,Core i7,11.0,8,DDR4,512.0,Windows 10,15.6,RTX 3050,2.0,0,0,74990
+DELL,Intel,Core i7,12.0,16,DDR5,512.0,Windows 11,15.6,NVIDIA RTX,1.0,0,0,168990
+DELL,Intel,Core i3,11.0,4,DDR4,256.0,Windows 10,14.0,Other,1.0,0,1,44348
+ASUS,Intel,Core i3,11.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,1,44990
+DELL,Intel,Core i3,10.0,8,DDR4,256.0,Windows 11,14.96,Other,1.0,0,1,40990
+DELL,AMD,Ryzen 5,11.0,8,DDR5,512.0,Windows 11,15.6,Other,1.0,0,0,81990
+ACER,Intel,Core i7,10.0,16,DDR4,256.0,Windows 10,15.6,Other,1.0,0,1,119990
+DELL,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,16.0,Other,1.0,0,1,89694
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,1,52490
+ASUS,Intel,Core i5,11.0,16,DDR4,256.0,Windows 10,15.6,Other,1.0,0,1,60990
+HP,AMD,Ryzen 7,11.0,16,DDR4,1024.0,Windows 11,16.1,NVIDIA RTX,1.0,0,1,104990
+ACER,Intel,Core i7,11.0,16,DDR4,1024.0,Windows 10,15.6,Other,1.0,0,1,134990
+HP,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,16.1,GTX 1650,1.0,1,0,84419
+Other,Intel,Core i3,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,37999
+DELL,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,AMD Radeon,1.0,0,0,51490
+ACER,Intel,Core i7,6.0,16,DDR4,128.0,Windows 10,15.6,GTX 980,1.0,0,0,116640
+HP,AMD,Ryzen 5,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,62690
+LENOVO,Intel,Core i5,10.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,62990
+ASUS,Intel,Core i3,10.0,4,DDR4,512.0,Windows 10,14.1,Other,1.0,0,0,30490
+DELL,Intel,Core i5,12.0,16,DDR5,512.0,Windows 11,15.6,RTX 3050,1.0,0,0,84990
+LENOVO,Intel,Celeron,4.0,4,DDR4,256.0,Windows 11,14.0,Other,1.0,0,0,25990
+LENOVO,AMD,Other,11.0,4,DDR4,256.0,Windows 10,14.0,Other,1.0,0,0,20990
+DELL,Intel,Core i7,12.0,16,DDR5,512.0,Windows 11,13.3,Other,1.0,0,0,112104
+LENOVO,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,84990
+ASUS,AMD,Ryzen 9,9.0,16,DDR4,1024.0,Windows 11,16.0,Other,1.0,0,1,130500
+ACER,Intel,Core i7,11.0,16,LPDDR4X,1024.0,Windows 10,14.0,Other,1.0,1,0,96938
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,NVIDIA RTX,1.0,0,0,75370
+HP,Intel,Core i5,7.0,8,DDR4,128.0,Windows 10,15.6,NVIDIA GTX,1.0,0,0,102551
+DELL,Intel,Core i5,11.0,16,DDR4,512.0,Windows 10,15.6,Other,1.0,1,1,79490
+ACER,Intel,Other,11.0,8,DDR4,256.0,Windows 11,14.0,Other,1.0,0,0,28490
+ASUS,Intel,Core i7,12.0,16,DDR5,512.0,Windows 11,16.0,Other,1.0,0,1,174990
+ASUS,Intel,Core i7,12.0,16,DDR5,512.0,Windows 11,15.6,Other,1.0,0,0,85541
+ASUS,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,1,0,76990
+ASUS,AMD,Ryzen 7,11.0,16,LPDDR5,1024.0,Windows 11,13.4,AMD Radeon,1.0,1,0,114990
+LENOVO,Intel,Core i3,10.0,4,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,39200
+HP,Intel,Core i7,12.0,16,DDR5,1024.0,Windows 11,16.1,Other,1.0,0,1,189577
+SAMSUNG,Intel,Core i5,12.0,16,LPDDR4X,512.0,Windows 11,15.6,Other,1.0,0,0,72990
+ACER,AMD,Ryzen 3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,34490
+DELL,Intel,Other,11.0,4,DDR4,256.0,Windows 11,15.6,Other,1.0,0,1,35500
+Other,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,15.6,Other,2.0,0,0,103890
+MSI,Intel,Core i5,11.0,16,LPDDR4X,512.0,Windows 10,14.0,Other,1.0,0,1,74990
+HP,Intel,Core i7,12.0,16,DDR5,1024.0,Windows 11,16.1,RTX 3070,1.0,0,1,189900
+ASUS,Intel,Core i5,11.0,8,LPDDR4X,512.0,Windows 11,13.3,Other,1.0,0,0,79990
+ASUS,AMD,Ryzen 5,11.0,16,LPDDR5,512.0,Windows 11,13.3,Other,1.0,1,0,99990
+LENOVO,Intel,Core i5,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,1,65990
+LENOVO,AMD,Other,11.0,4,DDR4,256.0,DOS,14.0,Other,1.0,0,0,18990
+DELL,AMD,Ryzen 5,11.0,8,DDR4,256.0,Windows 10,15.6,Other,1.0,0,0,52990
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,16.1,AMD Radeon,1.0,0,1,61490
+ACER,Intel,Core i7,11.0,16,LPDDR4X,1024.0,Windows 11,16.1,RTX 3050,1.0,0,0,114990
+LENOVO,Intel,Core i3,10.0,4,DDR4,256.0,Windows 10,15.6,Other,1.0,0,0,37890
+HP,AMD,Ryzen 7,11.0,16,DDR5,1024.0,Windows 11,16.1,RTX 3060,1.0,0,0,148990
+ACER,Intel,Core i5,11.0,16,LPDDR4X,512.0,Windows 11,16.1,Other,1.0,0,1,94990
+LENOVO,Intel,Core i5,11.0,16,DDR4,512.0,Windows 10,14.0,Other,3.0,1,1,84990
+DELL,Intel,Core i7,11.0,16,Unknown,512.0,Windows 10,15.6,RTX 3050TI,1.0,0,0,104990
+HP,AMD,Ryzen 3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,37990
+MSI,Intel,Core i7,10.0,16,DDR4,512.0,Windows 10,14.0,Other,1.0,0,1,104990
+ACER,Intel,Core i5,8.0,8,DDR3,512.0,Windows 10,14.0,Other,1.0,0,1,69351
+Other,Intel,Core i5,11.0,16,DDR4,512.0,Windows 11,15.6,NVIDIA RTX,2.0,0,0,89990
+DELL,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,16.0,Other,1.0,0,0,77966
+DELL,Intel,Core i3,11.0,8,DDR4,256.0,Windows 10,15.6,Other,1.0,0,1,46490
+HP,AMD,Ryzen 7,11.0,16,DDR5,512.0,Windows 11,16.1,RTX 3050,1.0,0,0,108689
+ASUS,Intel,Celeron,11.0,4,LPDDR4,512.0,Chrome OS,14.0,Other,1.0,1,0,25990
+SAMSUNG,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,67990
+ACER,Intel,Core i9,11.0,16,DDR4,1024.0,Windows 11,15.6,Other,1.0,0,0,139990
+DELL,AMD,Ryzen 7,11.0,16,DDR5,512.0,Windows 11,15.6,Other,1.0,0,0,124990
+ASUS,Intel,Core i7,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,59490
+LENOVO,AMD,Ryzen 5,11.0,8,DDR4,256.0,Windows 10,15.6,Other,1.0,0,1,64490
+ASUS,Intel,Core i7,8.0,16,DDR3,512.0,Windows 10,13.3,Other,1.0,0,1,99990
+HP,Intel,Core i7,12.0,8,DDR4,512.0,Windows 11,15.6,RTX 3050,1.0,0,0,88570
+Other,Intel,Core i7,10.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,1,59990
+HP,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,16.1,NVIDIA RTX,1.0,0,1,104091
+LENOVO,AMD,Ryzen 7,11.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,1,60490
+MSI,Intel,Core i5,10.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,42990
+DELL,AMD,Ryzen 5,11.0,16,DDR4,512.0,Windows 11,16.0,Other,1.0,0,0,67490
+LENOVO,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,117900
+INFINIX,Intel,Core i5,10.0,16,LPDDR4X,512.0,Windows 11,14.0,Other,1.0,0,0,46990
+LENOVO,Intel,Core i5,11.0,8,DDR4,512.0,Windows 10,13.0,Other,1.0,0,1,73990
+ASUS,Intel,Core i9,12.0,16,LPDDR5,1024.0,Windows 11,13.4,Other,1.0,1,0,191990
+ASUS,Intel,Core i5,8.0,8,LPDDR3,512.0,Windows 10,13.3,Other,1.0,0,1,73490
+HP,Intel,Celeron,11.0,8,DDR4,256.0,Windows 11,14.0,Other,1.0,0,0,25999
+HP,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,42490
+ASUS,AMD,Ryzen 7,11.0,16,DDR5,1024.0,Windows 11,16.0,Other,1.0,1,1,171990
+ASUS,Intel,Core i3,12.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,40990
+ASUS,AMD,Ryzen 5,11.0,16,LPDDR4X,512.0,Windows 11,14.0,Other,1.0,1,0,91990
+HP,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,54450
+ASUS,Intel,Ryzen 3,11.0,4,DDR4,256.0,Windows 10,15.6,Other,1.0,0,1,26990
+DELL,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 10,15.6,Other,1.0,1,1,89890
+ASUS,Intel,Core i7,12.0,16,LPDDR5,512.0,Windows 11,14.0,Other,1.0,0,0,104990
+ASUS,Intel,Core i5,11.0,8,LPDDR4X,512.0,Windows 11,15.6,Other,1.0,1,1,69990
+DELL,AMD,Ryzen 5,11.0,8,DDR4,256.0,Windows 10,15.6,Other,1.0,0,1,41990
+DELL,AMD,Ryzen 3,11.0,8,DDR4,256.0,Windows 11,14.0,Other,1.0,0,1,50852
+ASUS,Intel,Core i7,12.0,16,DDR5,1024.0,Windows 11,15.6,NVIDIA RTX,1.0,0,0,149990
+ASUS,Intel,Core i5,11.0,8,LPDDR4X,512.0,Windows 10,14.0,Other,1.0,0,1,75990
+ASUS,AMD,Ryzen 5,11.0,8,DDR4,1024.0,Windows 11,15.6,Other,1.0,0,1,65990
+ASUS,AMD,Ryzen 3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,34990
+ASUS,Intel,Core i5,11.0,16,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,88990
+ASUS,AMD,Ryzen 5,5.0,8,DDR4,512.0,Windows 11,15.6,GTX 165,1.0,0,0,61990
+DELL,Intel,Core i3,12.0,8,DDR5,512.0,Windows 11,15.6,Other,1.0,1,0,64490
+LENOVO,Intel,Core i7,8.0,8,DDR4,512.0,Windows 10,13.3,Other,1.0,0,1,86000
+SAMSUNG,Intel,Core i7,12.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,72990
+ACER,Intel,Core i7,7.0,8,DDR3,256.0,Windows 10,14.0,Other,1.0,1,1,119990
+ACER,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,47090
+HP,AMD,Ryzen 5,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,61990
+MSI,Intel,Core i5,11.0,8,DDR4,512.0,Windows 10,15.6,RTX 305,2.0,0,1,62990
+ASUS,Intel,Celeron,11.0,4,DDR4,128.0,Windows 11,11.6,Other,1.0,1,0,30490
+ASUS,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,57359
+HP,AMD,Ryzen 3,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,1,38999
+LENOVO,Intel,Core i5,8.0,8,DDR4,512.0,Windows 10,13.3,Other,1.0,0,1,74990
+DELL,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,91958
+ACER,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,GTX 1650,1.0,0,1,63999
+ASUS,AMD,Ryzen 7,11.0,16,LPDDR4X,1024.0,Windows 10,13.3,Other,1.0,0,1,79990
+HP,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,61000
+HP,Intel,Core i5,8.0,8,DDR4,256.0,Windows 10,15.6,Other,1.0,1,1,136590
+HP,Intel,Core i3,12.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,59990
+LENOVO,Intel,Core i5,10.0,8,DDR4,256.0,Windows 10,15.6,Other,1.0,0,0,75090
+ASUS,Intel,Core i5,8.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,0,81990
+DELL,AMD,Ryzen 5,11.0,8,DDR4,256.0,Windows 11,14.0,Other,1.0,0,0,36990
+ASUS,Intel,Core i5,10.0,8,DDR4,512.0,Windows 10,17.3,Other,1.0,0,0,73990
+LENOVO,Intel,Celeron,11.0,4,DDR4,256.0,Windows 11,11.6,Other,1.0,0,1,25490
+DELL,Intel,Core i3,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,41990
+ASUS,Intel,Core i3,12.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,40990
+LG,Intel,Core i5,12.0,8,DDR5,512.0,Windows 11,14.0,Other,3.0,0,0,92642
+ASUS,AMD,Ryzen 9,11.0,16,DDR5,1024.0,Windows 11,15.6,Other,1.0,0,0,164990
+HP,Intel,Core i7,10.0,16,DDR4,512.0,Windows 10,15.6,Other,1.0,1,1,162990
+DELL,Intel,Core i5,11.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,0,71990
+MSI,Intel,Core i5,10.0,8,DDR4,512.0,Windows 10,15.6,GTX 1650 ,2.0,0,1,53990
+MSI,Intel,Core i7,10.0,16,DDR4,256.0,Windows 10,15.6,Other,3.0,0,1,159990
+LENOVO,Intel,Core i7,12.0,8,DDR5,1024.0,Windows 11,16.0,RTX 3050 ,3.0,0,0,149990
+ASUS,AMD,Ryzen 7,11.0,16,LPDDR5,1024.0,Windows 11,13.3,Other,1.0,1,0,130999
+HP,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,15.6,GTX 1650,1.0,0,0,68200
+HP,AMD,Ryzen 3,5.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,0,40490
+LENOVO,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,73990
+INFINIX,Intel,Core i3,11.0,8,LPDDR4X,256.0,Windows 11,15.6,Other,1.0,0,0,34990
+HP,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,16.1,NVIDIA RTX,1.0,0,0,121677
+HP,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,41990
+ASUS,Intel,Celeron,11.0,4,DDR4,512.0,Windows 11,11.6,Other,1.0,0,0,24990
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,59890
+ASUS,Intel,Core i7,12.0,16,LPDDR5,1024.0,Windows 11,14.0,Other,1.0,1,1,116990
+DELL,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,1,0,110888
+DELL,Intel,Core i5,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,0,61890
+REALME,Intel,Core i3,11.0,8,DDR4,256.0,Windows 10,14.0,Other,1.0,0,1,46990
+LENOVO,Intel,Celeron,11.0,4,DDR4,512.0,Chrome OS,14.0,Other,1.0,0,0,23990
+DELL,Intel,Core i7,8.0,16,DDR3,512.0,Windows 10,13.3,Other,1.0,0,1,122475
+DELL,Intel,Core i7,12.0,16,DDR5,1024.0,Windows 11,15.6,RTX 3060,1.0,0,0,137490
+DELL,Intel,Core i5,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,72890
+MSI,Intel,Core i7,11.0,16,DDR4,1024.0,Windows 10,15.6,Other,2.0,1,1,154990
+MSI,Intel,Core i7,11.0,16,DDR4,1024.0,Windows 10,17.3,RTX 3070,1.0,0,0,179990
+ACER,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,61799
+HP,Intel,Core i5,11.0,8,DDR4,256.0,Windows 10,15.6,Other,1.0,0,1,68690
+HP,AMD,Ryzen 7,11.0,16,DDR5,512.0,Windows 11,16.2,RTX 3050 ,1.0,1,0,122560
+ASUS,Intel,Celeron,11.0,4,LPDDR4,512.0,Chrome OS,15.6,Other,1.0,1,0,25990
+HP,AMD,Ryzen 5,3.0,8,DDR4,256.0,Windows 10,14.0,Other,1.0,0,1,49290
+INFINIX,Intel,Core i7,10.0,16,LPDDR4X,512.0,Windows 11,14.0,Other,1.0,0,0,57999
+ASUS,AMD,Ryzen 5,11.0,8,DDR4,256.0,Windows 10,15.6,Other,1.0,0,1,69092
+MSI,Intel,Core i7,8.0,16,DDR4,512.0,Windows 10,15.6,GTX 1060,1.0,0,0,149990
+HP,Intel,Core i5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,64490
+LENOVO,Intel,Core i5,9.0,8,DDR4,256.0,Windows 10,15.6,Other,1.0,0,0,64390
+ASUS,Intel,Celeron,11.0,4,LPDDR4,512.0,Chrome OS,11.6,Other,1.0,1,0,22990
+LENOVO,Intel,Core i5,8.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,64821
+LENOVO,Intel,Core i7,11.0,16,DDR4,1024.0,Windows 11,16.0,Other,3.0,0,0,157990
+LENOVO,Intel,Core i5,11.0,16,DDR4,512.0,Windows 11,15.6,RTX 305,1.0,0,0,68990
+DELL,Intel,Core i7,11.0,16,DDR4,512.0,Windows 11,15.6,RTX 3050 TI,1.0,0,1,103990
+ASUS,Intel,Core i5,10.0,8,DDR4,1024.0,Windows 11,15.6,NVIDIA GTX,1.0,0,0,59990
+HP,Intel,Core i7,11.0,16,DDR4,1024.0,Windows 11,16.1,RTX 3070,1.0,0,1,195210
+LG,Intel,Core i5,12.0,8,DDR5,512.0,Windows 11,17.0,Other,3.0,0,0,106002
+MSI,Intel,Core i7,11.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,0,80590
+DELL,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,53990
+DELL,AMD,Ryzen 3,3.0,8,DDR4,256.0,Windows 10,15.6,Other,1.0,0,0,43490
+HP,AMD,Ryzen 5,11.0,16,DDR4,512.0,Windows 10,14.0,Other,1.0,0,1,64700
+MSI,Intel,Core i7,12.0,16,DDR4,1024.0,Windows 11,15.6,NVIDIA RTX,2.0,0,0,114990
+ASUS,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,0,35989
+ACER,Intel,Core i7,12.0,16,LPDDR5,1024.0,Windows 11,14.0,Other,1.0,0,0,115999
+LENOVO,Intel,Core i5,11.0,16,DDR4,512.0,Windows 10,14.0,Other,3.0,0,1,69000
+LENOVO,Intel,Core i5,11.0,16,LPDDR4X,512.0,Windows 11,14.0,Other,3.0,0,0,72990
+ASUS,Intel,Core i7,11.0,16,DDR4,1024.0,Windows 10,16.0,Other,1.0,0,1,152990
+DELL,Intel,Core i5,11.0,16,DDR4,512.0,Windows 10,15.6,Other,1.0,1,0,81490
+ACER,Intel,Core i3,11.0,4,DDR4,256.0,Windows 11,15.6,Other,1.0,0,1,37000
+ACER,Intel,Celeron,11.0,4,DDR4,512.0,Chrome OS,11.6,Other,1.0,0,0,23989
+ASUS,Intel,Celeron,11.0,4,DDR4,512.0,Windows 11,11.6,Other,1.0,0,0,21990
+SAMSUNG,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,70990
+MSI,Intel,Core i5,11.0,16,DDR4,512.0,Windows 10,15.6,NVIDIA RTX,2.0,0,1,73990
+ACER,Intel,Other,11.0,4,DDR4,256.0,Windows 11,14.0,Other,1.0,0,0,37990
+HP,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,NVIDIA GTX,1.0,0,1,62180
+DELL,Intel,Core i5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,60790
+HP,AMD,Ryzen 7,11.0,16,DDR4,1024.0,Windows 11,13.3,Other,1.0,1,1,84690
+ASUS,AMD,Ryzen 7,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,70500
+ASUS,Intel,Core i5,10.0,8,LPDDR3,512.0,Windows 10,14.0,Other,3.0,0,0,132790
+ASUS,Intel,Other,11.0,8,DDR4,256.0,Windows 11,14.0,Other,1.0,0,0,28960
+DELL,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,59999
+DELL,Intel,Core i5,5.0,8,DDR3,512.0,Windows 10,15.6,Other,1.0,1,1,68990
+ASUS,Intel,Core i5,10.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,59990
+HP,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,15.6,NVIDIA RTX,1.0,0,0,85990
+DELL,Intel,Core i7,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,1,1,99900
+DELL,AMD,Ryzen 5,11.0,16,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,60990
+LENOVO,Intel,Core i5,4.0,8,DDR3,512.0,Other,15.6,Other,1.0,0,0,52490
+ACER,Intel,Core i5,10.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,0,47990
+LENOVO,Intel,Celeron,11.0,4,LPDDR4X,512.0,Chrome OS,11.6,Other,1.0,1,0,28490
+ASUS,AMD,Ryzen 7,11.0,16,DDR4,1024.0,Windows 11,15.6,Other,1.0,0,0,115990
+INFINIX,Intel,Core i7,10.0,16,LPDDR4X,512.0,Windows 11,14.0,Other,1.0,0,0,54990
+ASUS,Intel,Core i7,10.0,16,LPDDR3,1024.0,Windows 10,14.0,Other,3.0,0,0,165990
+DELL,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,52890
+DELL,Intel,Core i3,10.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,1,43490
+LENOVO,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,66490
+LENOVO,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,57990
+HP,AMD,Ryzen 3,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,40700
+LENOVO,Intel,Core i5,8.0,4,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,56990
+DELL,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,0,57500
+ASUS,AMD,Ryzen 9,11.0,16,DDR5,1024.0,Windows 11,15.6,Other,1.0,0,0,189990
+APPLE,Apple,Apple M Series,11.0,8,UNIFIED MEMORY,512.0,Mac OS,13.6,Other,1.0,0,1,139000
+LENOVO,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,15.0,Other,2.0,0,0,47500
+HP,Intel,Core i5,10.0,8,DDR4,512.0,Windows 10,13.3,Other,1.0,1,1,81990
+LENOVO,Intel,Core i5,10.0,16,DDR4,512.0,Windows 10,14.0,Other,3.0,1,0,155411
+DELL,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,16.0,Other,1.0,0,1,76473
+ACER,Intel,Core i5,8.0,8,Unknown,512.0,Windows 10,15.6,GTX 1050 ,1.0,0,0,79258
+ASUS,Intel,Core i5,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,90488
+LENOVO,Intel,Core i7,10.0,16,DDR4,512.0,Windows 10,12.0,Other,1.0,0,0,138550
+ACER,Intel,Core i5,8.0,8,DDR3,256.0,Windows 10,14.0,Other,1.0,1,1,81998
+ASUS,Intel,Celeron,10.0,4,DDR4,256.0,Windows 11,14.0,Other,1.0,0,0,24540
+ASUS,Intel,Celeron,10.0,4,DDR4,256.0,Windows 11,14.0,Other,1.0,0,0,24540
+LENOVO,Intel,Core i7,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,105990
+ACER,AMD,Ryzen 7,11.0,16,LPDDR5,1024.0,Windows 11,16.0,Other,1.0,0,0,138999
+ASUS,AMD,Ryzen 7,11.0,8,DDR4,512.0,Windows 11,17.3,Other,1.0,0,1,72990
+HP,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,43500
+ASUS,Intel,Core i5,12.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,57359
+LENOVO,Intel,Core i7,10.0,16,LPDDR3,512.0,Windows 10,14.0,Other,3.0,0,0,174250
+ASUS,Intel,Core i5,12.0,16,DDR5,512.0,Windows 11,15.6,Other,1.0,0,0,92990
+HP,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,74070
+DELL,Intel,Core i5,10.0,8,DDR4,512.0,Windows 10,15.6,NVIDIA GTX,1.0,0,1,70890
+AVITA,Intel,Core i5,10.0,8,DDR4,256.0,Windows 10,14.0,Other,1.0,0,0,38476
+ACER,Intel,Core i5,9.0,8,DDR4,512.0,Windows 10,15.6,GTX 1650,1.0,0,1,57090
+LENOVO,Intel,Core i7,10.0,16,DDR4,512.0,Windows 10,13.3,Other,3.0,0,0,174527
+DELL,Intel,Core i7,8.0,8,DDR4,128.0,Windows 10,15.6,Other,1.0,0,1,82790
+HP,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,39999
+HP,Intel,Celeron,11.0,4,LPDDR4,512.0,Chrome OS,14.0,Other,1.0,1,0,32295
+ASUS,Intel,Core i5,8.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,0,85990
+ACER,AMD,Ryzen 3,11.0,4,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,34130
+ASUS,Intel,Core i5,8.0,8,DDR4,512.0,Windows 10,14.0,Other,1.0,0,1,54990
+DELL,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,107990
+DELL,AMD,Ryzen 7,11.0,16,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,89976
+ASUS,Intel,Core i7,10.0,8,DDR4,512.0,Windows 10,14.0,Other,3.0,0,0,93990
+LENOVO,Intel,Core i5,11.0,8,DDR4,1024.0,Windows 10,13.3,Other,1.0,0,1,67990
+HP,Intel,Core i7,12.0,16,DDR5,1024.0,Windows 11,16.1,RTX 3060,1.0,0,0,144480
+ASUS,Intel,Core i7,8.0,8,DDR4,256.0,Windows 10,14.0,Other,1.0,0,1,67990
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,51490
+HP,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,14.0,Other,1.0,0,0,53413
+AVITA,Intel,Core i5,10.0,8,DDR4,256.0,Windows 10,14.0,Other,1.0,0,0,36990
+HP,Intel,Core i5,10.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,1,1,126000
+DELL,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,1,1,114382
+HP,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,42000
+DELL,Intel,Core i5,11.0,16,LPDDR4X,512.0,Windows 11,13.4,Other,1.0,0,1,115785
+ASUS,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,1,39990
+HP,AMD,Ryzen 3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,36600
+LENOVO,AMD,Other,11.0,4,DDR4,256.0,DOS,14.0,Other,1.0,0,0,18990
+LENOVO,Intel,Core i3,10.0,8,DDR4,256.0,Windows 11,15.6,Other,2.0,0,1,35990
+MSI,Intel,Core i7,9.0,8,DDR4,512.0,Windows 10,15.6,GTX 1650,2.0,0,1,66990
+HP,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,1,66890
+DELL,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,1,1,69900
+ASUS,Intel,Celeron,11.0,4,LPDDR4,512.0,Chrome OS,11.6,Other,1.0,0,0,19490
+LENOVO,Intel,Core i3,10.0,8,DDR4,256.0,Windows 10,14.0,Other,1.0,0,1,42490
+HP,AMD,Ryzen 3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,40960
+DELL,Intel,Core i5,12.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,76090
+ASUS,Intel,Core i5,12.0,16,DDR5,512.0,Windows 11,15.6,NVIDIA RTX,1.0,0,0,82500
+DELL,Intel,Core i5,12.0,16,DDR5,512.0,Windows 11,13.4,Other,1.0,0,0,143036
+DELL,Intel,Core i3,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,0,46490
+ASUS,Intel,Core i3,11.0,4,DDR4,256.0,Windows 10,14.0,Other,1.0,0,1,34990
+Other,Intel,Celeron,11.0,4,LPDDR4,256.0,Windows 11,15.6,Other,1.0,0,0,23990
+HP,Intel,Core i3,10.0,4,DDR4,512.0,Windows 10,15.6,Other,1.0,0,0,39643
+ASUS,Intel,Core i7,7.0,8,Unknown,512.0,Windows 10,15.6,GTX 1050,1.0,0,0,74990
+LENOVO,Intel,Celeron,11.0,4,LPDDR4,512.0,Chrome OS,14.0,Other,1.0,1,0,28490
+DELL,Intel,Core i5,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,1,0,68990
+LENOVO,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,0,1,56990
+ASUS,Intel,Core i3,10.0,4,DDR4,512.0,DOS,14.0,Other,1.0,0,0,32990
+DELL,Intel,Core i5,11.0,16,DDR4,512.0,Windows 10,14.0,Other,1.0,0,1,67989
+DELL,AMD,Other,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,0,31750
+ASUS,AMD,Ryzen 7,11.0,16,DDR5,1024.0,Windows 11,17.3,NVIDIA RTX,1.0,0,0,152500
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 11,16.1,NVIDIA GTX,1.0,0,0,68400
+LENOVO,Intel,Core i3,11.0,8,DDR4,512.0,DOS,15.6,Other,1.0,0,0,34499
+DELL,Intel,Core i3,11.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,61202
+ASUS,Intel,Core i7,8.0,8,DDR4,256.0,Windows 10,14.0,Other,1.0,0,0,98912
+ACER,Intel,Core i9,12.0,16,DDR5,1024.0,Windows 11,15.6,Other,1.0,0,0,159990
+LENOVO,AMD,Ryzen 3,3.0,8,DDR4,512.0,Windows 11,15.6,Other,1.0,0,0,35398
+HP,AMD,Ryzen 5,11.0,8,DDR4,512.0,Windows 10,15.6,Other,1.0,1,1,87900
+LENOVO,Intel,Core i7,12.0,16,LPDDR5,512.0,Windows 11,14.0,Other,3.0,1,0,119990
+DELL,Intel,Core i5,11.0,16,DDR4,512.0,Windows 11,15.6,RTX 3050,1.0,0,0,68990
+DELL,Intel,Other,11.0,8,DDR4,256.0,Windows 11,15.6,Other,1.0,0,1,35990
+ASUS,Intel,Core i3,11.0,8,DDR4,256.0,Windows 10,15.6,Other,1.0,0,1,36990
+HP,Intel,Core i7,11.0,16,DDR4,512.0,Windows 11,15.6,Other,1.0,1,1,89999
